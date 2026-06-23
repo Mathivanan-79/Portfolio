@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mathivanan M | Software Developer Portfolio</title>
+  
+  <!-- Meta Tags for SEO -->
+  <meta name="description" content="Portfolio of Mathivanan M, a motivated Software Developer. Explore projects in Web Development, SQL Database systems, and backend applications.">
+  <meta name="keywords" content="Mathivanan M, Software Developer, Portfolio, Software Engineer, B.Tech IT, Web Developer, MySQL, Spring Boot">
+  <meta name="author" content="Mathivanan M">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Toast Notification for Form Submission -->
+  <div id="toast" class="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <span>Message sent successfully! I will get back to you soon.</span>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        MATHIVANAN <span class="logo-dot"></span>
+      </a>
+      <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-subtitle">Welcome to my space</p>
+      <h1 class="hero-title">Hi, I'm <span class="highlight">Mathivanan M</span></h1>
+
+      <p class="hero-desc">
+        A motivated B.Tech Information Technology student at SNS College of Technology. Passionate about engineering simple, efficient, and scalable software solutions. Specializing in backend development, relational databases (SQL), and modern front-end frameworks.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          View Projects <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="Mathivanan_M_Resume (2).pdf" class="btn btn-secondary" target="_blank" download="Mathivanan_M_Resume.pdf">
+          Download CV <i class="fa-solid fa-download"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Objective Section -->
+  <section id="about" class="reveal">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="about-highlight">
+          Aspiring Software Developer focused on building clean code systems, interactive web designs, and database applications.
+        </p>
+        <p>
+          I am currently pursuing my B.Tech in Information Technology and have developed a strong foundation in Object-Oriented Programming, Data Structures, and Software Development workflows. My internship and projects demonstrate my ability to translate technical knowledge into real-world applications.
+        </p>
+        <p style="margin-top: 1rem;">
+          Whether it is building custom Event Platforms, QR-based ordering solutions, or symptom-based medical apps, I enjoy solving problems and expanding my technical horizon.
+        </p>
+      </div>
+      <div class="about-cards">
+        <div class="about-card glass-panel">
+          <i class="fa-solid fa-code-branch about-card-icon"></i>
+          <h3>Software Developer</h3>
+          <p>OOP principles, inheritance, encapsulation, and algorithmic problem solving.</p>
+        </div>
+        <div class="about-card glass-panel">
+          <i class="fa-solid fa-desktop about-card-icon"></i>
+          <h3>Web Developer</h3>
+          <p>Crafting responsive frontends and interactive interfaces using HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="about-card glass-panel">
+          <i class="fa-solid fa-database about-card-icon"></i>
+          <h3>Database Designer</h3>
+          <p>Writing queries, structuring schemas, and working with MySQL and SQL systems.</p>
+        </div>
+        <div class="about-card glass-panel">
+          <i class="fa-solid fa-gears about-card-icon"></i>
+          <h3>Agentic AI</h3>
+          <p>Interested in automated workflows, AI agent design, and intelligent systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="reveal">
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+    <div class="skills-container">
+      
+      <!-- Languages -->
+      <div class="skills-category glass-panel">
+        <div class="skills-category-header">
+          <i class="fa-solid fa-code"></i>
+          <h3>Languages</h3>
+        </div>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span class="skill-name">Java (Core)</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">HTML / CSS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Databases & Query -->
+      <div class="skills-category glass-panel">
+        <div class="skills-category-header">
+          <i class="fa-solid fa-database"></i>
+          <h3>Databases & Query</h3>
+        </div>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span class="skill-name">SQL</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">DBMS / OOPS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools & Design -->
+      <div class="skills-category glass-panel">
+        <div class="skills-category-header">
+          <i class="fa-solid fa-compass-drafting"></i>
+          <h3>Design & IDEs</h3>
+        </div>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span class="skill-name">UI/UX Design (Figma/Canva)</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">VS Code / IntelliJ</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Timeline Section (Experience & Education) -->
+  <section id="timeline" class="reveal">
+    <h2 class="section-title">My <span>Journey</span></h2>
+    <div class="timeline-section-grid">
+      
+      <!-- Experience Column -->
+      <div>
+        <h3 class="timeline-column-title">
+          <i class="fa-solid fa-briefcase"></i> Experience
+        </h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <span class="timeline-badge">Jun 2024</span>
+            <h4 class="timeline-title">Java Developer Intern</h4>
+            <p class="timeline-subtitle">Coimbatore, Tamilnadu</p>
+            <div class="timeline-desc">
+              <p>Applied core Object-Oriented Programming (OOP) Principles such as inheritance, polymorphism, encapsulation, and abstraction to develop structured Java programs.</p>
+              <p style="margin-top: 0.5rem;">Strengthened logical thinking and problem-solving skills by implementing Data Structures & Algorithms to solve real-world programming tasks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education Column -->
+      <div>
+        <h3 class="timeline-column-title">
+          <i class="fa-solid fa-graduation-cap"></i> Education
+        </h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <span class="timeline-badge">Nov 2023 - Jun 2027</span>
+            <h4 class="timeline-title">B.Tech Information Technology</h4>
+            <p class="timeline-subtitle">SNS College of Technology | Coimbatore, Tamilnadu</p>
+            <p class="timeline-desc">Actively studying core IT subjects, algorithms, databases, and network architectures. Maintained a CGPA of 7.92 up to the 5th semester.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <span class="timeline-badge">Jun 2022 - May 2023</span>
+            <h4 class="timeline-title">Higher Secondary School Certificate (HSC)</h4>
+            <p class="timeline-subtitle">Sakthi Sai Matric Hr. Sec. School | Dindigul, Tamilnadu</p>
+            <p class="timeline-desc">Completed secondary schooling with a score of 87% in Science & Mathematics streams.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <span class="timeline-badge">Jun 2020 - Mar 2021</span>
+            <h4 class="timeline-title">Secondary Schooling</h4>
+            <p class="timeline-subtitle">R.C Matric School | Trichy, Tamilnadu</p>
+            <p class="timeline-desc">Finished school education focusing on scientific studies and foundational computing.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="reveal">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="web">Web Apps</button>
+      <button class="filter-btn" data-filter="java">Java & SQL</button>
+    </div>
+
+    <div class="projects-grid">
+      
+      <!-- Project 1 -->
+      <div class="project-card glass-panel" data-category="web">
+        <div class="project-thumbnail">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Bolt AI</span>
+            <span class="project-tag">Netlify</span>
+          </div>
+          <h3 class="project-title">Venue Connect</h3>
+          <p class="project-desc">
+            An online meeting & political venue booking platform designed for reserving halls and venues for parties, private functions, and social events.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card glass-panel" data-category="web">
+        <div class="project-thumbnail">
+          <i class="fa-solid fa-qrcode"></i>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Firebase</span>
+            <span class="project-tag">GitHub</span>
+          </div>
+          <h3 class="project-title">ScanToOrder</h3>
+          <p class="project-desc">
+            A QR-based smart food ordering system enabling customers in restaurants to scan a code, view a live menu, and submit orders directly without app installation.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card glass-panel" data-category="java">
+        <div class="project-thumbnail">
+          <i class="fa-solid fa-user-doctor"></i>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">MySQL</span>
+          </div>
+          <h3 class="project-title">Doctor Consultation Platform</h3>
+          <p class="project-desc">
+            A medical portal allowing patients to check disease predictions based on symptoms, book online sessions, and query records securely.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Source</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Certifications & Achievements Section -->
+  <div class="certifications-section" id="certifications">
+    <div class="certifications-inner">
+      <h2 class="section-title">Certifications &amp; <span>Credentials</span></h2>
+      <div class="certs-grid">
+        
+        <!-- Cert 1 -->
+        <div class="cert-card glass-panel">
+          <i class="fa-solid fa-certificate cert-icon"></i>
+          <div class="cert-content">
+            <h4>Java Spring Boot</h4>
+            <p class="cert-issuer">Udemy</p>
+            <p class="cert-date">Jan 2026</p>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="cert-card glass-panel">
+          <i class="fa-solid fa-certificate cert-icon"></i>
+          <div class="cert-content">
+            <h4>SQL Query Database</h4>
+            <p class="cert-issuer">Saylor.org</p>
+            <p class="cert-date">Apr 2026</p>
+          </div>
+        </div>
+
+
+        <!-- Cert 4 -->
+        <div class="cert-card glass-panel">
+          <i class="fa-solid fa-certificate cert-icon"></i>
+          <div class="cert-content">
+            <h4>Microsoft Azure</h4>
+            <p class="cert-issuer">Microsoft</p>
+            <p class="cert-date">May 2025</p>
+          </div>
+        </div>
+
+        <!-- Cert 5 -->
+        <div class="cert-card glass-panel">
+          <i class="fa-solid fa-certificate cert-icon"></i>
+          <div class="cert-content">
+            <h4>GitHub Version Control</h4>
+            <p class="cert-issuer">PrepInsta</p>
+            <p class="cert-date">Jan 2024</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Achievements -->
+      <h2 class="section-title" style="margin-top: 5rem;">Seminars &amp; <span>Achievements</span></h2>
+      <div class="achievements-grid">
+        <div class="achievement-card glass-panel">
+          <div class="achievement-num">01</div>
+          <div class="achievement-text">
+            <h4>Web Designing Competition</h4>
+            <p class="achievement-desc">Participated in Web Designing event held at Dr. N.G.P. Institute of Technology in 2023.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card glass-panel">
+          <div class="achievement-num">02</div>
+          <div class="achievement-text">
+            <h4>Paper Presentation</h4>
+            <p class="achievement-desc">Participated in the Paper Presentation Event at PSG Institute of Technology in 2025.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card glass-panel">
+          <div class="achievement-num">03</div>
+          <div class="achievement-text">
+            <h4>Agentic AI Workshop</h4>
+            <p class="achievement-desc">Attended the official Agentic AI Workshop event at SNS College of Technology in 2026.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card glass-panel">
+          <div class="achievement-num">04</div>
+          <div class="achievement-text">
+            <h4>EV Advancements Seminar</h4>
+            <p class="achievement-desc">Attended ABSEV Seminar (Advancements in Battery Science for E-Vehicles) at SriRamakrishna College of Engineering in 2024.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="reveal">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <div class="contact-container">
+      
+      <div class="contact-info">
+        <h3>Let's collaborate on your next project</h3>
+        <p style="color: var(--text-muted);">
+          I am currently open to internship opportunities, junior developer roles, and freelance collaborations. Feel free to reach out via email or any of my socials!
+        </p>
+        
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-icon-box glass-panel"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-detail-text">
+              <h4>Email Me</h4>
+              <p><a href="mailto:mathivananmanickam05@gmail.com">mathivananmanickam05@gmail.com</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-detail-item">
+            <div class="contact-icon-box glass-panel"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-detail-text">
+              <h4>Call Me</h4>
+              <p><a href="tel:+919361723885">+91 9361723885</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-detail-item">
+            <div class="contact-icon-box glass-panel"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-detail-text">
+              <h4>Location</h4>
+              <p>Trichy, Tamilnadu, India</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="https://linkedin.com/in/mathi-vanan-m" target="_blank" class="social-icon-btn glass-panel" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://leetcode.com/u/Mathi_vanan7/" target="_blank" class="social-icon-btn glass-panel" aria-label="LeetCode Profile"><i class="fa-solid fa-code"></i></a>
+          <a href="mailto:mathivananmanickam05@gmail.com" class="social-icon-btn glass-panel" aria-label="Email Mathivanan"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form-panel glass-panel">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="formName" class="form-label">Name</label>
+            <input type="text" id="formName" class="form-input" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <label for="formEmail" class="form-label">Email</label>
+            <input type="email" id="formEmail" class="form-input" placeholder="name@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="formMessage" class="form-label">Message</label>
+            <textarea id="formMessage" class="form-input" placeholder="Your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="logo">
+        MATHIVANAN <span class="logo-dot"></span>
+      </div>
+      <p class="footer-text">&copy; 2026 Mathivanan M. All Rights Reserved. Crafted with passion.</p>
+    </div>
+  </footer>
+
+  <!-- Custom Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
